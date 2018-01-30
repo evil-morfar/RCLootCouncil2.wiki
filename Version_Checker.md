@@ -11,7 +11,7 @@ PICTURE
 
 !(version-checker)[../img/Version checker.png]
 
-[[https://github.com/evil-morfar/RCLootCouncil2.wiki/blob/master/img/Version checker.png|alt=version-checker]]
+[[https://github.com/evil-morfar/RCLootCouncil2.wiki/blob/master/img/Version_checker.png|alt=version-checker]]
 
 ---------
 
