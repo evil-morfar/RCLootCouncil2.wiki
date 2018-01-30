@@ -9,9 +9,9 @@ A module to keep track of which version of **RCLootCouncil** each group or guild
 ---------
 PICTURE
 
-!(version-checker)[\\img\\Version checker.png]
+!(version-checker)[../img/Version checker.png]
 
-[[https://github.com/evil-morfar/RCLootCouncil2.wiki/blob/master/img/Version_checker.png|alt=version-checker]]
+[[https://github.com/evil-morfar/RCLootCouncil2.wiki/blob/master/img/Version checker.png|alt=version-checker]]
 
 ---------
 
