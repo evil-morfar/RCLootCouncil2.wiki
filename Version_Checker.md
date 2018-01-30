@@ -1,7 +1,7 @@
 # Version Checker
 Access:
-* "**/rc version**" or *"/rc ver" or "/rc v"*
-* or through the [options menu](Options.md).
+* **/rc version** or */rc ver* or */rc v*
+* or through the [options menu](Options).
 
 A module to keep track of which version of **RCLootCouncil** each group or guild member has installed. It also keeps track of modules and their version.
 
@@ -11,7 +11,7 @@ PICTURE
 
 !(version-checker)[\\img\\Version checker.png]
 
-[[https://github.com/evil-morfar/RCLootCouncil2.wiki/master/img/Version_checker.png|alt=version-checker]]
+[[https://github.com/evil-morfar/RCLootCouncil2.wiki/blob/master/img/Version_checker.png|alt=version-checker]]
 
 ---------
 

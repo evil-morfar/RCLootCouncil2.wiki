@@ -172,7 +172,7 @@ The majority of these settings determines the layout and permissions for everyon
    Enabled by default. Selecting this will only make the above settings apply when you're in a raid group. *This has nothing to do with raid instances, only the fact that your group has been converted to a raid.*
 
 
-##### Looting Options
+#### Looting Options
 Most of these settings only applies when RCLootCouncil handles loot, as per the settings above. As a reminder, a session refers to a set of items being rolled on and voted for. A session is started by the master looter, and only then will people see the loot frame and councilmembers the voting frame. *Note: "Auto Award" is not affeted by these options.*
 
 * **Auto Start**  
@@ -207,7 +207,7 @@ Most of these settings only applies when RCLootCouncil handles loot, as per the 
    Disabled by default. When enabled, any tradable item received by anyone in the group is added to the session frame. If this happens while you're in combat, they session frame is delayed until you leave combat. If this happens while a session is running, then it's delayed until that session has ended. While originally aimed at BoE drops, this does allow the addon to handle all tradable items dropped without using Master Loot.
 
 
-##### Voting Options
+#### Voting Options
 As a reminder, the Master Looter is always considered part of the council.
 
 * **Self Vote**  
@@ -278,7 +278,8 @@ Each reason has its' own line of options, each controlling only that reason:
 3. **Log**  
    If checked, this reason will be saved in the loot history when ever an item is awarded using it. If unchecked, it'll never get saved.
 4. **Disenchant**  
-   If checked, this is the reason used when awarded items with the [disenchant button]() in the voting frame. Only one reason can be selected for this. [ ](TODO Link)
+   If checked, this is the reason used when awarded items with the [disenchant button]() in the voting frame. Only one reason can be selected for this.
+   [](TODO Link)
 
 
 * **Reset**  
