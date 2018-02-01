@@ -58,6 +58,15 @@ Most of these settings are personal options with no importance for the rest of t
 * **Append realm names**  
    Disabled by default. When enabled, all player names not from your own realm will be displayed as "player-realm". When disabled, only the player name is shown.
 
+Test | Test
+-----|-----
+Activate | Enabled by default. Disabling this will turn off RCLootCouncil for all intents and purposes, meaning you won't receive any loot requests or other visual indications of RCLootCouncil being active. Background stuff like version syncing are still active. If used in a raid group, a "Disabled" response is sent to the master looter whenever a loot session is started. This option is reset on every logout/reload. If you're the Master Looter this is the only way of turning off automatic handling of loot.
+Auto Open | Enabled by default. When enabled, any time a session starts the voting frame will automatically open, provided the master looter has allowed you it. Otherwise a message is displayed, letting you know a session has begun, and the voting frame can be opened with "/rc open".
+Auto Close | Disabled by default. When enabled, the voting frame will close automatically when the master looter ends the session, i.e. when the last item is awarded.
+**Minimize in combat**  | Disabled by default. When enabled, all RCLootCouncil frames will automatically be minimized when entering combat. Frames will be maximized again once combat ends.
+**Append realm names**  | Disabled by default. When enabled, all player names not from your own realm will be displayed as "player-realm". When disabled, only the player name is shown.
+
+
 #### Buttons
 
 [//]: # ( TODO Links to sections with more info)
@@ -141,16 +150,22 @@ Texture files are gathered through LibSharedMedia-3.0. This means other addons c
    Reverts the skin back to how it looked when it was last saved.
 
 ## Profile  
-Standard Ace3 profile selection.
+Standard Ace3 profile selection. Note: any changes here does not affect the loot history. Changing most of these will trigger a UI reload.
 
-* **Current Profile**  
-Switch between select profiles. Every option, except the loot history itself, described on this page is bound to this profile.
+* **Reset Profile**  
+Resets the current selected profile to the default settings. This will effectively reset all changes made to options in RCLootCouncil and any modules storing data within the same profile (which most do).
 
-* **Copy profile**  
+* **New**  
+Creates a new profile using default settings.
+
+* **Existing Profiles**  
+Switch between profiles. Every option, except the loot history itself, described on this page is bound to this profile.
+
+* **Copy from**  
 Select a profile to copy into your "Current Profile". This will overwrite everything in your "Current Profile".
 
-* **Delete Profile**  
-Deletes your "Current Profile". This is irreversible, use with caution.
+* **Delete a Profile**  
+Deletes your "Current Profile". This is irreversible, use with caution. Has confirmation.
 
 
 # Master Looter
