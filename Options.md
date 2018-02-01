@@ -1,4 +1,6 @@
-# Options
+Access:
+* **/rc config** or */rc c*
+* or through Interface -> AddOns
 
 Contains descriptions of every option in RCLootCouncil. Each option is named after its' (english) in-game name so it's easily searchable. All major categories also have direct links below:
 
@@ -57,14 +59,6 @@ Most of these settings are personal options with no importance for the rest of t
 
 * **Append realm names**  
    Disabled by default. When enabled, all player names not from your own realm will be displayed as "player-realm". When disabled, only the player name is shown.
-
-Test | Test
------|-----
-Activate | Enabled by default. Disabling this will turn off RCLootCouncil for all intents and purposes, meaning you won't receive any loot requests or other visual indications of RCLootCouncil being active. Background stuff like version syncing are still active. If used in a raid group, a "Disabled" response is sent to the master looter whenever a loot session is started. This option is reset on every logout/reload. If you're the Master Looter this is the only way of turning off automatic handling of loot.
-Auto Open | Enabled by default. When enabled, any time a session starts the voting frame will automatically open, provided the master looter has allowed you it. Otherwise a message is displayed, letting you know a session has begun, and the voting frame can be opened with "/rc open".
-Auto Close | Disabled by default. When enabled, the voting frame will close automatically when the master looter ends the session, i.e. when the last item is awarded.
-**Minimize in combat**  | Disabled by default. When enabled, all RCLootCouncil frames will automatically be minimized when entering combat. Frames will be maximized again once combat ends.
-**Append realm names**  | Disabled by default. When enabled, all player names not from your own realm will be displayed as "player-realm". When disabled, only the player name is shown.
 
 
 #### Buttons
