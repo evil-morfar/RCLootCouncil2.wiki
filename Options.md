@@ -68,7 +68,7 @@ Most of these settings are personal options with no importance for the rest of t
    Clicking this is the same as doing "/rc test 3". The usual restrictions apply.
 
 * **Version Check**  
-   A shortcut for "/rc version" - opens the version frame.
+   A shortcut for "/rc version" - opens the version frame. See [Version Checker](Version-Checker).
 
 * **Sync**  
    A shortcut for "/rc sync" - opens the synchronizer frame.
@@ -185,7 +185,7 @@ The majority of these settings determines the layout and permissions for everyon
 Most of these settings only applies when RCLootCouncil handles loot, as per the settings above. As a reminder, a session refers to a set of items being rolled on and voted for. A session is started by the master looter, and only then will people see the loot frame and councilmembers the voting frame. *Note: "Auto Award" is not affeted by these options.*
 
 * **Auto Start**  
-   Disabled by default. When enabled, this will essentially skip the session frame step, and start a session with all eligible items. When disabled, you'll see the session frame with an editable list of items before starting the session.
+   Disabled by default. When enabled, this will essentially skip the session frame step, and start a session with all eligible items. When disabled, you'll see the session frame with an editable list of items before starting the session. See also: [Session Setup](Session-Setup).
 
 * **Alt click Looting**  
    Enabled by default. When enabled, this allows you to add items from the WoW loot list by holding ALT and clicking on an item. Items are added to the session frame, and it can only be done before a session is started. The session frame doesn't need to be shown for this to work, but it only works on items in the WoW loot list - use "/rc add" for other items.
