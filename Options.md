@@ -95,19 +95,19 @@ Most of these settings are personal options with no importance for the rest of t
    Disabled by default. When enabled, the class icon in the voting frame is replaced with an icon of the candidates' current specialization.
 
 #### Loot History
-Unlike most settings here, which are bound to a specific [Ace3 profile](#profile), the loot history stores its data on a faction-realm profile. This means every character on the same realm and faction shares the same loot history, and it cannot be changed through the [profile](#profile) section.
+Unlike most settings here, which are bound to a specific [Ace3 profile](#profile), the loot history stores its data on a faction-realm profile. This means every character on the same realm and faction shares the same [loot history](Loot-History), and it cannot be changed through the [profile](#profile) section.
 
-[//]: # (TODO Links to loot history sections)
+
 * **Enable Loot History**  
-   Enabled by default. When enabled, any award handled with RCLootCouncil is registered and saved in the loot history, whenever the master looter sends it. The actual data is stored in the RCLootCouncil Saved Variables file.
+   Enabled by default. When enabled, any award handled with RCLootCouncil is registered and saved in the [loot history](Loot-History#Details), whenever the master looter sends it. The actual data is stored in the RCLootCouncil Saved Variables file.
 
 
 
 * **Send History**  
-   Enabled by default. When enabled, sends out loot history data when ever you award an item as the master looter. Requires "Enable Loot History" to be enabled to function. This does nothing for non master looters. As master looter, you can disable this to only track loot history locally.
+   Enabled by default. When enabled, sends out [loot history](Loot-History) data when ever you award an item as the master looter. Requires "Enable Loot History" to be enabled to function. This does nothing for non master looters. As master looter, you can disable this to only track loot history locally.
 
 * **Open the Loot History**  
-   A shortcut for "/rc history" - opens the loot history.
+   A shortcut for ["/rc history"](Loot-History) - opens the loot history.
 
 * **Clear Loot History**  
    Clicking this will clear the entire loot history. Doing this is not recoverable, and thus it has a confirmation pop-up.

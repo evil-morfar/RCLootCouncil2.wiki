@@ -29,6 +29,7 @@ Closes the sync frame.
 
 ### Sync data
 By default two data types are available for syncing:  
+
 **Settings**  
 Your RCLootCouncil settings as they appear in the [Options Menu](Options). This does *not* include [profile settings](Options#profile). When receiving these, your current profile is overwritten with the received data. Essentially, this just makes sure two players have identical settings.
 

@@ -5,7 +5,7 @@ Example : */rc help*
 Many chat commands have multiple shorthand syntaxes listed after *alt:*.  
 Some commands takes additional arguments listed in **bold**. Arguments between brackets **[ ]** are optional while all others are required. Arguments are always separated with a space.
 
-Commands marked with a **+** only available when being registered as the Master Looter for your group, i.e. when you're ungrouped, or being the Group Leader and/or Master Looter of the group.
+Commands marked with a **+** are only available when being registered as the Master Looter for your group, i.e. when you're ungrouped, or being the Group Leader and/or Master Looter of the group.
 
 
 ## Commands
@@ -26,12 +26,12 @@ Opens the [RCLootCouncil Options](Options) to the [Council Tab](Options#council)
 
 #### version
 alt: *ver* or *v*  
-Opens the [Version Checker](#Version-Checker).
+Opens the [Version Checker](Version-Checker).
 
 
 #### history
 alt: *his* or *h*  
-Opens the [Loot History frame](#Loot-History).
+Opens the [Loot History frame](Loot-History).
 
 
 #### sync
@@ -39,7 +39,7 @@ Opens the [Synchronizer Frame](Synchronizer).
 
 
 #### open
-Opens the [Voting Frame](Voting-Frame) if available and unrestricted.
+Opens the [Voting Frame](Voting-Frame) if available and accessible.
 
 
 #### reset
