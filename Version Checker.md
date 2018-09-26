@@ -6,8 +6,9 @@ A module to keep track of which version of **RCLootCouncil** each group or guild
 
 
 ---------
-
+<p align="center">
 [[https://github.com/evil-morfar/RCLootCouncil2/wiki/img/Version_checker.png|alt=version-checker]]
+</p>
 
 ---------
 
