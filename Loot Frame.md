@@ -52,13 +52,3 @@ Need        | Mainspec/Need
 Greed       | Offspec/Greed
 Minor Upgrade | Minor Upgrade
 Pass        | Pass
-
-*Tier tokens*
-
-Button text | Response the council sees
-------------|-------------------------
-4 Piece     | 4th Tier Piece
-2 Piece     | 2nd Tier Piece
-Other Piece | Tier Piece that doesn't complete a set
-Upgrade     | Upgrade to existing tier/random upgrade
-Pass        | Pass

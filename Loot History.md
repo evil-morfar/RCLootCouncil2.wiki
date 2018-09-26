@@ -108,3 +108,14 @@ Furthermore some technical data is stored for display and sorting purposes:
 * Tier token slot
 * Token roll flag
 * Relic roll flag
+
+### Mass Deletion
+From v2.9 it's possible to delete large chunks of the loot history at once, such as old entires or from a specific candidate. The actual interface is located in the [options menu](Options#mass-deletion). The following delete criterias are available:
+
+Type         | Effect
+------------ | -------
+**Name**     | Deletes all entries by the selected candidate.
+**Date**     | Deletes all entries older than the selected amount of days.
+**Patch**    | Deletes all entries older than the day the selected patch was released.
+
+*Note: Reverting these deletion is usually impossible, hence the confirm popup. You might be lucky the data is still available in the Saved Variables backup "/SavedVariables/RCLootCouncil.lua.bak". in case you regret.*

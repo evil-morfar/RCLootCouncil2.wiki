@@ -38,6 +38,10 @@ Opens the [Loot History frame](Loot-History).
 Opens the [Synchronizer Frame](Synchronizer).
 
 
+### trade
+Opens the [TradeUI](TradeUI).
+
+
 #### open
 Opens the [Voting Frame](Voting-Frame) if available and accessible.
 

@@ -101,8 +101,6 @@ Unlike most settings here, which are bound to a specific [Ace3 profile](#profile
 * **Enable Loot History**  
    Enabled by default. When enabled, any award handled with RCLootCouncil is registered and saved in the [loot history](Loot-History#Details), whenever the master looter sends it. The actual data is stored in the RCLootCouncil Saved Variables file.
 
-
-
 * **Send History**  
    Enabled by default. When enabled, sends out [loot history](Loot-History) data when ever you award an item as the master looter. Requires "Enable Loot History" to be enabled to function. This does nothing for non master looters. As master looter, you can disable this to only track loot history locally.
 
@@ -110,7 +108,10 @@ Unlike most settings here, which are bound to a specific [Ace3 profile](#profile
    A shortcut for ["/rc history"](Loot-History) - opens the loot history.
 
 * **Clear Loot History**  
-   Clicking this will clear the entire loot history. Doing this is not recoverable, and thus it has a confirmation pop-up.
+Clicking this will clear the entire loot history. Doing this is not recoverable, and thus it has a confirmation pop-up.
+
+* **Mass Deletion**  
+   This is covered in the [Loot History Module](Loot-History#Mass-Deletion).
 
 
 ## Appearance
@@ -211,9 +212,14 @@ Most of these settings only applies when RCLootCouncil handles loot, as per the 
    Enabled by default. When enabled, Bind on Equip items are handled like any other item. Disable if you never want them handled automatically.
 
 
-[//]: # (TODO Needs better name/description)
 * **Autoloot All BoE**  
-   Disabled by default. When enabled, any tradable item received by anyone in the group is added to the session frame. If this happens while you're in combat, they session frame is delayed until you leave combat. If this happens while a session is running, then it's delayed until that session has ended. While originally aimed at BoE drops, this does allow the addon to handle all tradable items dropped without using Master Loot.
+   Disabled by default. When enabled, any BoE (Bind on Equip) item received by anyone in the group is added to the session frame. If this happens while you're in combat, the session frame is delayed until you leave combat. If disabled, BoE items are not added.
+
+* **Trade Messages**  
+   Enabled by default. When enabled, RCLootCouncil will print a confirmation to the chat window whenever a candidate succesfully trades an item to the winner.
+
+* **Allow Keeping**  
+   Disabled by default. When enabled, RCLootCouncil will ask a candidate if they want to keep any tradeable item they receive via a popup. If they click yes, the item is not added to the session, otherwise the item is added as normal.
 
 
 #### Voting Options
@@ -241,7 +247,7 @@ As a reminder, the Master Looter is always considered part of the council.
    Disabled by default. When enabled, this allows non council members to see the voting frame like a regular council member, except it doesn't them to vote. When disabled, only council members are able to open or see the voting frame.
 
 * **Add Rolls**  
-   Disabled by default. When enabled, this will automatically add 1-100 random rolls to all items in the session. This is the equivalent of clicking "Add Rolls" in the right click menu on all items. Multiple copies of the same item receive the same roll - otherwise each item gets a different roll, and all rolls are sent to the council. The rolls themselves are the same as each candidate doing a "/roll" except they are guaranteed to be different so ties are impossible.
+   Disabled by default. When enabled, this will automatically add 1-100 random rolls to all items in a session. This is the equivalent of clicking "Add Rolls" in the right click menu on all items. Multiple copies of the same item receive the same roll - otherwise each item gets a different roll, and all rolls are sent to the council. The rolls themselves are the same as each candidate doing a "/roll" except they are guaranteed to be different so ties are impossible.
 
 #### Ignore Options
 These items will never be handled automatically.
@@ -340,7 +346,7 @@ Most of these settings are hidden if the group is disabled.
 
 ## Buttons and Responses
 Each response is paired with a button.
-You have a set of buttons (max 10) available for 3 different item types: tier tokens, relics and every thing else. You can customize each of these buttons are their response as you like. Each category also have a predefined pass button that can't be altered, and will always be furthest to the right in the loot frame.
+You have a set of buttons (max 10) available for a number of different loot slots and categories. You can customize each of these buttons are their response as you like. Each category also have a predefined pass button that can't be altered, and will always be furthest to the right in the loot frame.
 
 #### Buttons and Responses
 This is the default category for items that doesn't have their own.
@@ -357,11 +363,21 @@ Each button has it's own line and the order determines the order on the loot fra
 3. **Response**  
    The response text. Unlike the button text, this is the result of pressing the button, i.e. what's shown in the voting frame. This should resemble the button text, but can be longer as there's more room for it.
 
-#### Tier buttons and responses
-If enabled, these buttons and responses are used when handling tier tokens, and tier tokens only. If disabled, the normal buttons and responses are used. The configuration is similar to above.
+#### Additional Buttons
+This section allows you to add different buttons and responses for a specific type of items. This is evaluated by the item's inventory slot type - these are pretty self explanatory - however you also have two groups of slot types available; *Azerite Armor* and *Weapons*.
 
-#### Relic buttons and responses
-If enabled, these buttons and responses are used when handling artifact relics. Configuration is the same as above.
+*Azerite Armor* is basically head, shoulder, and chest slot combined, and if enabled all of these item types will use these buttons.
+
+*Weapons* include all one-handed and two-handed weapons, but not off hands only items.
+
+**Note:** if you specify multiple slots an item can fit, e.g. head and Azerite Armor, the most specific slots' buttons are chosen, in this case the head slot. All items use the default buttons and responses if no additional buttons have been created.
+
+* **Slot**  
+   The item slot for which you want to add specific buttons to.
+* **Add Button**  
+   Click to add a new section of options for the selected slot.
+
+All of the additional buttons follows the exact same layout as the normal buttons, with the exception of the added *Remove* button to the section, which simply removes the additional buttons. All additional buttons and responses are also generically blank when created.
 
 
 #### Timeout
