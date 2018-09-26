@@ -10,6 +10,8 @@ The module that shows items in a session, and enables candidate to select a resp
 
 ---
 
+All tradeable loot is by default sent to the ML (group leader) to start a session with. This is all done automatically, and only if the item is tradeable. If enabled [(see "Allow Keeping")](Options#looting-options) you'll get the option to keep your item through a popup that asks if you want to keep a tradeable item. Clicking yes means it's yours, and it won't be added to the session.
+
 The Loot Frame will show at most 5 items at a time, and for this example only 1 item entry is covered, as they're basically all the same.
 
 1. **Item Icon**  
@@ -40,6 +42,8 @@ The Loot Frame is how candidates selects their response (rolls) for items, and t
 Depending on [settings](Options#response), some items may be autopassed or otherwise rolled for before being shown in the Loot Frame - this is almost always printed in chat for clarification.
 
 The buttons shown here depends on the Master Looter's [settings](Options#buttons-and-responses), and this is where the "button text" part of the settings are used. Once a button is pressed, the response is sent immediately and it cannot be reversed (but the Master Looter can reannounce one or more items to a specific or group of candidates from the voting frame).
+
+A blue border will appear around an item you own to indicate that it's your item. Do note that depending on your group leaders' settings, you might not get to keep an item you got through PL. Group leaders are urged to inform their raiders about this before hand.
 
 
 ---
