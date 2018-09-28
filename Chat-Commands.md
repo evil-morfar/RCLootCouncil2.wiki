@@ -17,14 +17,14 @@ Commands marked with a **+** are only available when being registered as the Mas
 * [open](#open)
 * [reset](#reset)
 * [whisper](#whisper)
-* [test](#test+)
-* [fulltest](#fulltest+)
-* [add](#add+)
-* [award](#award+)
-* [winners](#winners+)
-* [list](#list+)
-* [remove](#remove+)
-* [clear](#clear+)
+* [test](#test)
+* [fulltest](#fulltest)
+* [add](#add)
+* [award](#award)
+* [winners](#winners)
+* [list](#list)
+* [remove](#remove)
+* [clear](#clear)
 
 
 ## Commands
