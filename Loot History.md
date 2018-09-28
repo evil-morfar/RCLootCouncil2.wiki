@@ -59,7 +59,7 @@ Enables you to manipulate the Loot History by right clicking on any entry. Chang
 
 ---
 
-[[https://github.com/evil-morfar/RCLootCouncil2/wiki/img/Loot_history_rclick.png|alt=loot-history-rightclick]]
+[[https://github.com/evil-morfar/RCLootCouncil2/wiki/img/Loot_history_rightclick.png|alt=loot-history-rightclick]]
 
 ---
 1. **Name**  
