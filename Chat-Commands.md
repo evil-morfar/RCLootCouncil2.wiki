@@ -7,6 +7,25 @@ Some commands takes additional arguments listed in **bold**. Arguments between b
 
 Commands marked with a **+** are only available when being registered as the Master Looter for your group, i.e. when you're ungrouped, or being the Group Leader and/or Master Looter of the group.
 
+* [help](#help)
+* [config](#config)
+* [council](#council)
+* [version](#version)
+* [history](#history)
+* [sync](#sync)
+* [trade](#trade)
+* [open](#open)
+* [reset](#reset)
+* [whisper](#whisper)
+* [test](#test+)
+* [fulltest](#fulltest+)
+* [add](#add+)
+* [award](#award+)
+* [winners](#winners+)
+* [list](#list+)
+* [remove](#remove+)
+* [clear](#clear+)
+
 
 ## Commands
 
