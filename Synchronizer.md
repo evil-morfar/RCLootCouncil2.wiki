@@ -20,7 +20,7 @@ The data you want to sync. Settings and Loot History are available by default, b
 Who you'd like to receive the data.
 3. **Help icon**  
 Hover over this icon to see a small guide on how syncing works.
-4. **Status bar**  
+4. **Status bar** (not shown)  
 During a sync, the status bar shows information of the data transfer.
 5. **Sync Button**  
 Click this to initiate a sync.
