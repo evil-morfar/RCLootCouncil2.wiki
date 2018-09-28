@@ -14,79 +14,79 @@ Commands marked with a **+** are only available when being registered as the Mas
 alt: *' ' (blank)*  
 Prints the list of commands along with a short explanation. The list is also shown if a non-existent command is entered.
 
-
+---
 #### config
 alt: *c*  
 Opens the [RCLootCouncil Options](Options).
 
-
+---
 #### council
 Opens the [RCLootCouncil Options](Options) to the [Council Tab](Options#council).
 
-
+---
 #### version
 alt: *ver* or *v*  
 Opens the [Version Checker](Version-Checker).
 
-
+---
 #### history
 alt: *his* or *h*  
 Opens the [Loot History frame](Loot-History).
 
-
+---
 #### sync
 Opens the [Synchronizer Frame](Synchronizer).
 
-
+---
 #### trade
 Opens the [TradeUI](TradeUI).
 
-
+---
 #### open
 Opens the [Voting Frame](Voting-Frame) if available and accessible.
 
-
+---
 #### reset
 Resets all RCLootCouncil frames to their original position.
 
-
+---
 #### whisper
 Shows a quick guide on how the [whisper system](Options#response-from-chat) works.
 
-
+---
 #### test+
 **[number]**  
 Starts a test session with a **number** of items (or 1 if not provided) selected randomly from an internal item list.
 
-
+---
 #### fulltest+
 alt: *ftest*  
 **[number]**  
 Same as [test](#test), except the items are selected randomly from the latest raid in the Encounter Journal.
 
-
+---
 #### add+
 **item1 [, item2, item3, item4, ...]**  
 Adds an **item** (as produced by shift-clicking an item) to the [session frame](Session-Frame). Several items can be added at once, and doesn't have to have a space between them.
 
-
+---
 #### award+
 Starts a session with looted items tagged for [award later](TODO link).
 
-
+---
 #### winners+
 Prints a list of the winners of items currently in your bags.
 
-
+---
 #### list+
 Prints a list of all items in your bags that either are awarded, or should be awarded later.
 
-
+---
 #### remove+
 **number1 [,number2, number3, number4, ...]**  
 Removes items from the list gathered with [/rc list](#list). Each **number** provided will remove the item indexed at that number.
 
-
+---
 #### clear+
 Removes all items from the list gathered with [/rc list](#list).
 
