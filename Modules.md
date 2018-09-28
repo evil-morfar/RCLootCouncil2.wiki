@@ -14,4 +14,4 @@ Name                             |  Access                 | Description
 
 Common for the majority of these modules is their similar looking window (except the options menu), which consists of a title bar, and their content. The title bar can always be double-clicked to minimize said window, and again to maximize it. They also all share the ability to be scaled: simply hold down "ctrl" and scroll the mousewheel while hovering over the window.
 
-Several plugins with new modules are also available, check the [addon description](https://github.com/evil-morfar/RCLootCouncil2/README.md) for a list of those.
+Several plugins with new modules are also available, check the [addon description](https://github.com/evil-morfar/RCLootCouncil2/blob/master/README.md) for a list of those.
