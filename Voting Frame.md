@@ -93,6 +93,7 @@ Shown when right-clicking on a candidate. Only available for the group leader.
    Name of the affected candidate.
 2. **Award**  
    Click to award the item to the selected candidate.
+   It's possible to use the award button to re-award an item that has already been awarded. Simply click the award button on a new candidate, and everything is updates to reflect the changes, including the [Loot History](Loot-history).
 3. **Award For ...**  
    This menu allows you to award the item for a specific [Award Reason](Options#award-reasons).
 4. **Award Later**  
