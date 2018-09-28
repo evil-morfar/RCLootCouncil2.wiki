@@ -4,9 +4,9 @@ Name                             |  Access                 | Description
 ------------                     |-----------------        |-------------
 [Voting Frame](Voting-Frame)     | Council Members         |Handles the loot council decisions and awarding of items during sessions.
 [Loot Frame](Loot-Frame)         | Everyone                | Allows candidates to roll for items.
-[Session Frame](Session-Setup)   | Master Looter           | Prepares items for a session.
+[Session Frame](Session-Frame)   | Master Looter           | Prepares items for a session.
 [Loot History](Loot-History)     | Everyone                | Shows recorded loot history.
-[Version Frame](Version-Checker) | Everyone                | Checks for installed RCLootCouncil and modules versions.
+[Version Checker](Version-Checker) | Everyone                | Checks for installed RCLootCouncil and modules versions.
 [Synchronizer](Synchronizer)     | Everyone                | Handles syncing of RCLootCouncil data.
 [TradeUI](TradeUI)               | Everyone                | Handles tradeables.
 [Options Menu](Options)          | Everyone                | Handles all RCLootCouncil settings.

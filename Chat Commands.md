@@ -67,7 +67,7 @@ Same as [test](#test), except the items are selected randomly from the latest ra
 
 #### add+
 **item1 [, item2, item3, item4, ...]**  
-Adds an **item** (as produced by shift-clicking an item) to the [session frame](Session-Setup). Several items can be added at once, and doesn't have to have a space between them.
+Adds an **item** (as produced by shift-clicking an item) to the [session frame](Session-Frame). Several items can be added at once, and doesn't have to have a space between them.
 
 
 #### award+

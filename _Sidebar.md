@@ -5,6 +5,6 @@
    * [Loot Frame](Loot-Frame)
    * [Session Frame](Session-Frame)
    * [Loot History](Loot-History)
-   * [Version Frame](Version-Checker)
+   * [Version Checker](Version-Checker)
    * [Synchronizer](Synchronizer)
    * [Options Menu](Options)
