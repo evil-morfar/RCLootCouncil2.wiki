@@ -50,7 +50,6 @@ A blue border will appear around an item you own to indicate that it's your item
 
 ---
 ###### Default buttons
-*Normal buttons*
 
 Button text | Response the council sees
 ------------|-------------------------
