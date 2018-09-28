@@ -5,9 +5,9 @@ Access:
 The module that shows items in a session, and enables candidate to select a response for each item.
 
 ---
-
+<p align="center">
 [[https://github.com/evil-morfar/RCLootCouncil2/wiki/img/Loot_frame.png|alt=loot-frame]]
-
+</p>
 ---
 
 All tradeable loot is by default sent to the ML (group leader) to start a session with. This is all done automatically, and only if the item is tradeable. If enabled [(see "Allow Keeping")](Options#looting-options) you'll get the option to keep your item through a popup that asks if you want to keep a tradeable item. Clicking yes means it's yours, and it won't be added to the session.

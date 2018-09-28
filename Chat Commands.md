@@ -38,7 +38,7 @@ Opens the [Loot History frame](Loot-History).
 Opens the [Synchronizer Frame](Synchronizer).
 
 
-### trade
+#### trade
 Opens the [TradeUI](TradeUI).
 
 

@@ -7,7 +7,9 @@ A module that allows for a one way in-game synchronization of settings, loot his
 
 ---
 
+<p align="center">
 [[https://github.com/evil-morfar/RCLootCouncil2/wiki/img/Sync_frame.png|alt=sync-frame]]
+</p>
 
 ---
 

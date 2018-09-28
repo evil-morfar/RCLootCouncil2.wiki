@@ -7,7 +7,9 @@ A module that grants the Master Looter an overview of the items to include in a 
 
 ---
 
+<p align="center">
 [[https://github.com/evil-morfar/RCLootCouncil2/wiki/img/Session_frame.png|alt=session-frame]]
+</p>
 
 ---
 
