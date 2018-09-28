@@ -12,7 +12,7 @@
 **RCLootCouncil** is an addon intended to facilitate and speed up the loot council process - something that still exists even though Blizzard has forced Personal Loot upon us all. It's a tool that can be used in many ways, but for the vast majority of users it's all about clicking their response in the [Loot Frame](Loot-Frame).
 
 
-All loot candidates (i.e. users of the addon) should familiarize themselves with the [Loot Frame](Loot-Frame) as that's usually all they're getting to see. There's also a few [Options](Options) available, although most are intended for the group leader (Master Looter). [Options](Options) available to everyone is located in the main [options](Options) page, while ML (Master Looter) specific options are located in the [Master Looter section](Options#Master-Looter). Another important window is the [TradeUI](TradeUI) which you'll see any time you need to trade an item to someone else.
+All loot candidates (i.e. users of the addon) should familiarize themselves with the [Loot Frame](Loot-Frame) as that's usually all they're getting to see. There's also a few [Options](Options) available, although most are intended for the group leader (Master Looter). [Options](Options) available to everyone is located in the main [options](Options) page, while ML (Master Looter) specific options are located in the [Master Looter section](Options#master-looter). Another important window is the [TradeUI](TradeUI) which you'll see any time you need to trade an item to someone else.
 
 All tradeable items are by default sent to the ML for distribution, who then starts a session, for which all candidates can roll on through the [Loot Frame](Loot-Frame). Councilmembers will see the [Voting Frame](Voting-Frame), in which they make their decision.
 
