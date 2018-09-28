@@ -1,10 +1,10 @@
 # Welcome to the RCLootCouncil2 wiki!
 
 ### Table of Contents
-* [Getting Started](#Getting-Started)
-* [Getting Started as a Council Member](#Getting-Started-as-a-Council-Member)
-* [Getting Started as the Group Leader/Master Looter](#Getting-Started-as-the-Group-Leader/Master-Looter)
-* [Other Ressources](#Other-Ressources)
+* [Getting Started](#getting-started)
+* [Getting Started as a Council Member](#getting-started-as-a-council-member)
+* [Getting Started as the Group Leader/Master Looter](#getting-started-as-the-group-leader/master-looter)
+* [Other Ressources](#other-ressources)
 
 
 ## Getting Started
