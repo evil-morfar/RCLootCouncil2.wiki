@@ -393,7 +393,7 @@ All of the additional buttons follows the exact same layout as the normal button
 "More Info" is the name of the latest award history in the voting frame, which shows the latest 5 items received by the selected candidate, filtered by responses. This is the options for that filter.
 
 * **Number of Responses**  
-   This controls which responses should show up in the more info. The number is tied to the order of the responses in the ["Buttons and Responses"](#buttons-and-responses) section, i.e. selecting 1 will only show awards that matches the first response in either button category (by default that means *"MainSpec/Need"* and *"4th Tier Piece"*). Selecting 2 will show awards matching the first two responses in each category, and so on
+   This controls which responses should show up in the more info. The number is tied to the order of the responses in the ["Buttons and Responses"](#buttons-and-responses) section, i.e. selecting 1 will only show awards that matches the first response in either button category (by default that means *"MainSpec/Need"*). Selecting 2 will show awards matching the first two responses in each category, and so on
 
 
 #### Response from chat
