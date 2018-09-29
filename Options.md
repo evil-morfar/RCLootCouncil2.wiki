@@ -309,7 +309,7 @@ Most of these settings are hidden if the group is disabled.
    Enabled by default. When enabled, this will announce when you award an item according to the settings below. You can announce in up to two different channels at once - each with a different text, if required. Disable to never announce awards.
 
 * **Channels**  
-   Select which channel to announce in or "None" to disable. "Group" is a dynamic option that will output to a channel relevant to your current group. The message will be printed to your chat if the channel is invalid at the time of announcement. Do note the message will be sent directly as if you wrote it yourself.
+   Select which channel to announce in or "None" to disable. "Group" is a dynamic option that will output to a channel relevant to your current group (party or raid). The "Chat" options simply outputs to your own chat. The message will be printed to your chat if the channel is invalid at the time of announcement. Do note the message will be sent directly as if you wrote it yourself.
 
 * **Message**  
    The message to send to the channel when awarding items. There's a handful of keyword substitutions available - each will be replaced with the following:
