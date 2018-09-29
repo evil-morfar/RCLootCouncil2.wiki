@@ -117,5 +117,6 @@ Type         | Effect
 **Name**     | Deletes all entries by the selected candidate.
 **Date**     | Deletes all entries older than the selected amount of days.
 **Patch**    | Deletes all entries older than the day the selected patch was released.
+**Days**     | Deletes all entries older than the specific entered number of days. This is a basic calculation, so rational numbers are allowed if you want to get very specific.
 
 *Note: Reverting these deletion is usually impossible, hence the confirm popup. You might be lucky the data is still available in the Saved Variables backup "/SavedVariables/RCLootCouncil.lua.bak". in case you regret.*
