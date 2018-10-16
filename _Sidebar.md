@@ -7,4 +7,5 @@
    * [Loot History](Loot-History)
    * [Version Checker](Version-Checker)
    * [Synchronizer](Synchronizer)
+   * [TradeUI](TradeUI)
    * [Options Menu](Options)
