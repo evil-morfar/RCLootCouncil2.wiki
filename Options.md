@@ -293,8 +293,11 @@ Each reason has its' own line of options, each controlling only that reason:
 3. **Log**  
    If checked, this reason will be saved in the loot history when ever an item is awarded using it. If unchecked, it'll never get saved.
 4. **Disenchant**  
-   If checked, this is the reason used when awarded items with the [disenchant button]() in the voting frame. Only one reason can be selected for this.
-   [](TODO Link)
+   If checked, this is the reason used when awarded items with the [disenchant button](Voting-Frame#Session-info-and-options) in the voting frame. Only one reason can be selected for this.
+5. **Move up**  
+   Moves the row 1 line up.
+6. **Move down**  
+   Moves the row 1 line down.
 
 
 * **Reset**  
@@ -362,6 +365,11 @@ Each button has it's own line and the order determines the order on the loot fra
    The color responses will have anywhere the response appears.
 3. **Response**  
    The response text. Unlike the button text, this is the result of pressing the button, i.e. what's shown in the voting frame. This should resemble the button text, but can be longer as there's more room for it.
+4. **Move Up**  
+   Moves the row 1 line up.
+5. **Move Down**  
+   moves the row 1 line down.
+
 
 #### Additional Buttons
 This section allows you to add different buttons and responses for a specific type of items. This is evaluated by the item's inventory slot type - these are pretty self explanatory - however you also have two groups of slot types available; *Azerite Armor* and *Weapons*.
