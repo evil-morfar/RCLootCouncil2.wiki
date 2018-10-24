@@ -323,6 +323,7 @@ Most of these settings are hidden if the group is disabled.
    + &**s**  - session id, order of the item in the voting frame.
    + &**t**  - item type, as shown in the voting frame.
    + &**n**  - roll, if rolls were added to that session.
+   + &**o**  - the original owner of the item.
 
 
 #### Announce Considerations
