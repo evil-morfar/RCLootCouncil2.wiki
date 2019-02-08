@@ -36,3 +36,4 @@ Finally once you enter an instance you'll be prompted with a popup asking you if
 ## Other ressources
 * [Chat Commands](Chat-Commands)
 * [List of Modules](Modules)
+* [Changelog](https://github.com/evil-morfar/RCLootCouncil2/blob/master/changelog.md)

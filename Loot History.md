@@ -97,6 +97,7 @@ The following data from a session is stored in the loot history:
 * Winner's class
 * Group size
 * Note
+* Original Owner
 
 Furthermore some technical data is stored for display and sorting purposes:
 * ResponseID

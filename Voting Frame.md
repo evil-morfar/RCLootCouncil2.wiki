@@ -20,7 +20,7 @@ These are all the info shown outside of the table of candidates. Some of these a
 [[https://github.com/evil-morfar/RCLootCouncil2/wiki/img/Voting_frame1.png|alt=voting-frame1]]
 
 1. **Item Info**  
-   Here various info about the item in the currently viewed session is shown. This includes the icon, name, ilvl, type, and any bonuses the item might have. You can double the icon to toggle a permanent item tooltip.
+   Here various info about the item in the currently viewed session is shown. This includes the icon, name, ilvl, type, and any bonuses the item might have. If the item was looted with Personal Loot, then the owner is listed here aswell. You can double the icon to toggle a permanent item tooltip.
 2. **Award Info**  
    Shown when an item has been awarded. Simply shows whom the item was awarded to, and as a reminder that this item has been awarded.
 3. **Disenchant Button**  
@@ -37,7 +37,7 @@ These are all the info shown outside of the table of candidates. Some of these a
    x: is the number of people that have fully looted the boss.  
    y: is the number of people in the group.  
 
-   These are color coded for ease of reference. Hovering over the string shows a tooltip with more detailed information, included the status of each group member.
+   These are color coded for ease of reference. Hovering over the string shows a tooltip with more detailed information, including the status of each group member.
 7. **Vote Status**  
    This shows the number of councilmembers that have voted, and how many still have to. Hovering over it shows the names of those.
 8. **More Info Button**  
@@ -68,9 +68,10 @@ All columns are sortable by clicking on their header, with a few even sorting by
 5. **Response**  
    The candidate's response. This might be a default status text depending on the candidate's selection in the [Loot Frame](Loot-Frame) and/or other events, but is otherwise related to the group leader's options for the [specific item](Options#buttons-and-responses).
 6. **Ilvl**  
-   The candidate's ilvl.
+   The candidate's equipped ilvl.
 7. **Diff**  
-   The difference between the candidate's lowest equipped item level in the related slot and the item in the session.
+   The difference between the candidate's lowest equipped item level in the related slot and the item in the session.   
+   If the item in the session is a trinket or ring, and the candidate has equipped a version of it, then that item is used for comparison instead of the above (as the new item would replace it).
 8. **Gear**  
    The candidate's gear in the related item slot. Hover the icon to see the item tooltip. Note: Candidate gear is logged at the beginning of a fight so they can't cheat by swapping in a lower ilvl piece. Up to two gear pieces are shown depending on the slot.
 9. **Votes**  

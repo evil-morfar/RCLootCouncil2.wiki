@@ -45,7 +45,8 @@ Opens the [RCLootCouncil Options](Options) to the [Council Tab](Options#council)
 ---
 #### version
 alt: *ver* or *v*  
-Opens the [Version Checker](Version-Checker).
+**[any]**    
+Opens the [Version Checker](Version-Checker). If any argument is added it instead prints any outdated client registered in your current group or guild.
 
 ---
 #### history

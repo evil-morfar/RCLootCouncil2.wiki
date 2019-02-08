@@ -1,1 +1,1 @@
-**RCLootCouncil Wiki** 2018 - *Potdisc*
+**RCLootCouncil Wiki** 2019 - *Potdisc*
