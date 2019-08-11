@@ -327,7 +327,7 @@ Most of these settings are hidden if the group is disabled.
    + &**t**  - item type, as shown in the voting frame.
    + &**n**  - roll, if rolls were added to that session.
    + &**o**  - the original owner of the item.
-   + &**m**  - the winner's supplied note, or "<none>".
+   + &**m**  - the winner's supplied note, or "none".
 
 
 #### Announce Considerations
