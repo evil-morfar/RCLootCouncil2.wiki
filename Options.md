@@ -93,7 +93,7 @@ Most of these settings are personal options with no importance for the rest of t
 #### Frame options
 * **Auto Trade**  
    Disabled by default. When enabled, items are automatically added to the trade window whenever you trade with a candidate that has won an item currently sitting in your inventory. If disabled, you'll get a popup asking for permission to add the item(s) whenever you open a trade window with the winner.
-   
+
 * **Spec Icon Icon**  
    Disabled by default. When enabled, the class icon in the voting frame is replaced with an icon of the candidates' current specialization.
 
@@ -327,6 +327,7 @@ Most of these settings are hidden if the group is disabled.
    + &**t**  - item type, as shown in the voting frame.
    + &**n**  - roll, if rolls were added to that session.
    + &**o**  - the original owner of the item.
+   + &**m**  - the winner's supplied note, or "<none>".
 
 
 #### Announce Considerations
