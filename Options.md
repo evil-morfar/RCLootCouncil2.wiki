@@ -276,7 +276,7 @@ These items will never be handled automatically.
 Most of these settings are hidden if the group is disabled.
 
 * **Auto Award**  
-   Disabled by default. When enabled, this allows you to automatically give out items. Do be careful, as auto awards are done instantly without any confirmation.
+   Disabled by default. When enabled, this allows you to automatically give out any equipable items. Do be careful, as auto awards are done instantly without any confirmation.
 
 * **Quality Limits**  
    These control the quality an item must have to be auto awarded. Both limits are included, meaning to automatically give out only *rare* items (blue) both the upper and lower limit should be set to rare. The group's loot threshold will automatically be lowered when RCLootCouncil is handling loot if required.  
