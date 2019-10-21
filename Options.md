@@ -62,7 +62,6 @@ Most of these settings are personal options with no importance for the rest of t
 
 #### Buttons
 
-[//]: # ( TODO Links to sections with more info)
 * **Test**  
    Clicking this is the same as doing "/rc test 3". The usual restrictions apply.
 
@@ -70,7 +69,7 @@ Most of these settings are personal options with no importance for the rest of t
    A shortcut for "/rc version" - opens the version frame. See [Version Checker](Version-Checker).
 
 * **Sync**  
-   A shortcut for "/rc sync" - opens the synchronizer frame.
+   A shortcut for "/rc sync" - opens the synchronizer frame. See [Synchronizer](Synchronizer)
 
 #### Response
 * **Auto Pass**  
