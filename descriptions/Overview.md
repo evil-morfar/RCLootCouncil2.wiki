@@ -9,3 +9,6 @@ Details on the reaward system.
 
 #### [Adding items manually](descriptions/ManuallyAddingItems)
 A detailed description on how to manually add items to/start a session.
+
+#### [Window size/display](descriptions/WindowDisplay)
+Details on how to scale the frames, and automatically show/hide them.
