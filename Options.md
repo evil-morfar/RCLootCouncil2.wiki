@@ -170,17 +170,27 @@ The majority of these settings determines the layout and permissions for everyon
 ## General
 * **Usage**  
    Choose when you want to use RCLootCouncil. In this section, "use" and "enabled" refers to when to handle dropped loot. 3 options are available:
-   - *Ask me everytime I become Master Looter* - default. Will produce a pop-up asking if you want to use RCLootCouncil any time you become Master Looter.
-   - *Always use RCLootCouncil when I'm Master Looter* - automatically enables RCLootCouncil whenever you become the Master Looter. A message is still printed as a reminder when RCLootCouncil is enabled.
-   - *Never use RCLootCouncil* - selecting this will never prompt you to start using RCLootCouncil. Currently there's no way to use RCLootCouncil with this selected.
+   - *Ask me every time Personal Loot is enabled* - default. Will produce a pop-up asking if you want to use RCLootCouncil any time you're in a group and enter an instance.
+   - *Always use RCLootCouncil with Personal Loot* - automatically enables RCLootCouncil whenever you're the group leader in an instance with Personal Loot enabled, i.e. always. A message is still printed as a reminder when RCLootCouncil is enabled.
+   - *Never use RCLootCouncil* - selecting this will never prompt you to start using RCLootCouncil. Currently there's no way to use RCLootCouncil with this selected.  
 
-   Note neither of these options directly disables RCLootCouncil at any point, and most features are always useable. It's even possible to render these usage options irrelevant depending on other selected options.
-
-* **Leader Usage**  
-   Enabled by default. Selecting this will make the above selection also apply when you're the group leader and enter a raid instance. E.g. "*Ask me everytime I become Master Looter*" essentially becomes "*Ask me everytime I'm group leader and enter a raid*". This is in addition to the "Usage" setting, not a replacement - i.e. ask me when I'm master looter OR enter a raid as leader.
 
 * **Only use in raids**  
    Enabled by default. Selecting this will only make the above settings apply when you're in a raid group. *This has nothing to do with raid instances, only the fact that your group has been converted to a raid.*
+
+   Note neither of these options directly disables RCLootCouncil at any point, and most features are always useable. It's even possible to render these usage options irrelevant depending on other selected options.
+
+
+
+#### *Classic*
+* **Usage**  
+   In the Classic version, these options are shown instead:
+   - *Ask me every time I become Master Looter* - default. Will produce a pop-up asking if you want to use RCLootCouncil any time you become Master Looter.
+   - *Always use RCLootCouncil when I'm Master Looter* - automatically enables RCLootCouncil whenever you become the Master Looter. A message is still printed as a reminder when RCLootCouncil is enabled.
+   - *Never use RCLootCouncil* - selecting this will never prompt you to start using RCLootCouncil. Currently there's no way to use RCLootCouncil with this selected.
+
+* **Leader Usage**  
+   Enabled by default. Selecting this will make the above selection also apply when you're the group leader and enter a raid instance. E.g. "*Ask me every time I become Master Looter*" essentially becomes "*Ask me every time I'm group leader and enter a raid*". This is in addition to the "Usage" setting, not a replacement - i.e. ask me when I'm master looter OR enter a raid as leader.
 
 
 #### Looting Options
