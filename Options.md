@@ -1,5 +1,5 @@
 Access:
-* **/rc config** or */rc c*
+* `/rc config` or `/rc c`
 * or through Interface -> AddOns
 
 Contains descriptions of every option in RCLootCouncil. Each option is named after its' (english) in-game name so it's easily searchable. All major categories also have direct links below:

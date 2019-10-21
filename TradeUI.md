@@ -1,5 +1,5 @@
 Access:
-* **/rc trade**
+* `/rc trade`
 * and automatic popup.
 
 A module to make trading way easier after being forced to use Personal Loot all the time.

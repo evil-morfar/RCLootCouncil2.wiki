@@ -1,5 +1,5 @@
 Access:
-* **/rc sync**
+* `/rc sync`
 * or through the [options menu](Options).
 
 

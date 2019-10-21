@@ -1,6 +1,7 @@
 Access:
 * Automatically popups when a session starts.
-* or starting a session manually with "/rc test" as the Group Leader/Master Looter or alone
+* or starting a session manually with `/rc test` as the Group Leader/Master Looter or alone
+* or `/rc open`.
 
 
 The main module in which the council handles their business.

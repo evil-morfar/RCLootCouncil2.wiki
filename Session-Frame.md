@@ -1,6 +1,6 @@
 Access:
 * Start a session as Master Looter
-* or "/rc test" as the Group Leader/Master Looter or alone
+* or `/rc test` as the Group Leader/Master Looter or alone
 
 
 A module that grants the Master Looter an overview of the items to include in a session before starting it. This will only be shown if testing, or if the ["Auto Start"](Options#looting-options) option is disabled.

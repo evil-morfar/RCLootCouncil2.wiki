@@ -1,5 +1,5 @@
 Access:
-* **/rc history** or */rc his* or */rc h*
+* `/rc history` or `/rc his` or `/rc h`
 * or through the [options menu](Options).
 
 A module that handles displaying and manipulating of the loot history from awards handled by **RCLootCouncil**.
