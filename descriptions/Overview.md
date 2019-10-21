@@ -6,3 +6,6 @@ Explains how you can test RCLootCouncil.
 
 #### [Reawards](descriptions/Reaward)
 Details on the reaward system.
+
+#### [Adding items manually](descriptions/ManuallyAddingItems)
+A detailed description on how to manually add items to/start a session.
