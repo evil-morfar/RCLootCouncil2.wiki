@@ -38,13 +38,13 @@ Finally once you enter an instance you'll be prompted with a popup asking you if
 ## Classic
 The Classic version of RCLootCouncil is based of the same core addon as the retail version, but with certain elements changed to fit in the Classic environment. This wiki is still fully useable for the Classic version. Certain sections have additional notes for the Classic version, but otherwise just treat any "Personal Loot" references as "Master Loot".
 
-A full list of changes in the Classic version is available [here](ClassicChanges).
+A full list of changes in the Classic version is available [here](Classic-Changes).
 
 
 
 ## Other ressources
-* [Detailed feature descriptions](descriptions/Overview)
+* [Detailed feature descriptions](Features-Overview)
 * [Chat Commands](Chat-Commands)
 * [List of Modules](Modules)
-* [Classic Changes](ClassicChanges)
+* [Classic Changes](Classic-Changes)
 * [Changelog](https://github.com/evil-morfar/RCLootCouncil2/blob/master/changelog.md)
