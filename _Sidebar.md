@@ -9,3 +9,4 @@
    * [Synchronizer](Synchronizer)
    * [TradeUI](TradeUI)
    * [Options Menu](Options)
+* [Features Overview](Features-Overview)
