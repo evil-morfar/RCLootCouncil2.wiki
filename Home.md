@@ -43,6 +43,7 @@ A full list of changes in the Classic version is available [here](ClassicChanges
 
 
 ## Other ressources
+* [Detailed feature descriptions](descriptions/Overview)
 * [Chat Commands](Chat-Commands)
 * [List of Modules](Modules)
 * [Classic Changes](ClassicChanges)
