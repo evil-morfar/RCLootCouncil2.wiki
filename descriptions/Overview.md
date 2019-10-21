@@ -3,3 +3,6 @@ Overview of detailed descriptions for specific features available in RCLootCounc
 ---
 #### [Tests](descriptions/tests)
 Explains how you can test RCLootCouncil.
+
+#### [Reawards](descriptions/Reaward)
+Details on the reaward system.
