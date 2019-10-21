@@ -92,7 +92,7 @@ Most of these settings are personal options with no importance for the rest of t
 * **Auto Trade**  
    Disabled by default. When enabled, items are automatically added to the trade window whenever you trade with a candidate that has won an item currently sitting in your inventory. If disabled, you'll get a popup asking for permission to add the item(s) whenever you open a trade window with the winner.
 
-* **Spec Icon Icon**  
+* **Spec Icon** *Not in Classic*  
    Disabled by default. When enabled, the class icon in the voting frame is replaced with an icon of the candidates' current specialization.
 
 #### Loot History
