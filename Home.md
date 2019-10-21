@@ -4,6 +4,7 @@
 * [Getting Started](#getting-started)
 * [Getting Started as a Council Member](#getting-started-as-a-council-member)
 * [Getting Started as the Group Leader/Master Looter](#getting-started-as-the-group-leader/master-looter)
+* [Classic Version](#classic)
 * [Other Ressources](#other-ressources)
 
 
@@ -33,7 +34,16 @@ Next comes the [council](Options#council). A one-man council is totally viable (
 
 Finally once you enter an instance you'll be prompted with a popup asking you if you want to use **RCLootCouncil** - by default it will never try to handle anything without you accepting usage through this popup (this behavior can be changed in the [usage options](Options#general)). Once anyone loots a tradeable item, you'll see the [Session Frame](Session-Frame) with said item, and you can start the session from there.
 
+
+## Classic
+The Classic version of RCLootCouncil is based of the same core addon as the retail version, but with certain elements changed to fit in the Classic environment. This wiki is still fully useable for the Classic version. Certain sections have additional notes for the Classic version, but otherwise just treat any "Personal Loot" references as "Master Loot".
+
+A full list of changes in the Classic version is available [here](ClassicChanges).
+
+
+
 ## Other ressources
 * [Chat Commands](Chat-Commands)
 * [List of Modules](Modules)
+* [Classic Changes](ClassicChanges)
 * [Changelog](https://github.com/evil-morfar/RCLootCouncil2/blob/master/changelog.md)
