@@ -1,7 +1,7 @@
 Sometimes you want to manually add an item to a session. Here's a detailed how-to guide:
 
 ## The command
-The group loader (*Master Looter in Classic*) can always add to a session or start a new with the `/rc add` command.
+The group leader (*Master Looter in Classic*) can always add to a session or start a new with the `/rc add` command.
 The command syntax is:
 
 `add [owner] item[,item2...]`
