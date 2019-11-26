@@ -1,4 +1,4 @@
-You may award an by mistake or find out the winner of an item didn't want the item anyway etc. In either case you ight find yourself in need of reawarding an item.
+You may award an item by mistake or find out the winner didn't want it anyway etc. In either case you might find yourself in need of reawarding an item.
 
 To simplify, awarding an item in RCLootCouncil serves three purposes:
 
