@@ -71,18 +71,29 @@ Contains a list of all available responses (except status texts), some listed by
 
 ### Details
 
+#### Import
+**RCLootCouncil** currently supports two types of import:
+
+1. Player Export.
+   * The exact same data as exported with the `Player Export` option.
+2. CSV Export
+   * **Either** the exact same data as exported with the `CSV Export` option, or
+   * custom/edited data as described in the [CSV import article](CSV-Import).
+
+Note: if you simply seek to share you data with others, do use the `Player Export`. It's a lot simpler and doesn't involve the same amount of checks as the CSV import.
+
 #### Export
 **RCLootCouncil** allows you to export your loot history to various file types and formats. If you think an export type is missing or lacking data, just let me know. Currently, the following exports are available:
 
 Type | Description
 ----------|-------------
 TSV      | A tab-delimited export, primarily designed for use with Excel. Might be useable in other spreadsheet programs aswell.
-CSV      | A standard comma separated output.
+CSV      | A standard comma separated output. Can be imported. Use this if you want to edit your data.
 BBCode   | A standard BBCode (Bulletin Board Code) output used by a lot of forums.
 BBCode SMF | As BBCode, but modified for SMF.
 EQdkp-Plus XML | EQdkp-Plus XML output for use on Enjin sites.
 Discord | A simple output for use in Discord messages.
-Player Export | An output that can be imported by another player.
+Player Export | Serialized lua export. Can be imported. Great for sharing you history with others.
 
 *Note: not all exports adheres to the selected data/name, and none of them currently respects filters.*
 
@@ -106,9 +117,7 @@ Furthermore some technical data is stored for display and sorting purposes:
 * Instance difficulty id
 * Instance map id
 * Internal id
-* Tier token slot
-* Token roll flag
-* Relic roll flag
+* Other awarded item info
 
 ### Mass Deletion
 From v2.9 it's possible to delete large chunks of the loot history at once, such as old entires or from a specific candidate. The actual interface is located in the [options menu](Options#mass-deletion). The following delete criterias are available:
