@@ -1,3 +1,9 @@
+## Table of Contents
+
+* [Exporting Data](#exporting-data)
+* [Importing Data](#importing-data)
+* [Field Description](#field-description)
+
 
 ## Exporting Data
 Open the Loot History, select "CSV" from the export dropdown, and hit export. The export frame now opens and have all the data pre-selected. Simply copy the data (Windows: `Ctrl+C`) and paste it where you need it.  
