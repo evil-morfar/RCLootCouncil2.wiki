@@ -92,7 +92,7 @@ Most of these settings are personal options with no importance for the rest of t
 * **Auto Trade**  
    Disabled by default. When enabled, items are automatically added to the trade window whenever you trade with a candidate that has won an item currently sitting in your inventory. If disabled, you'll get a popup asking for permission to add the item(s) whenever you open a trade window with the winner.
 
-* **Spec Icon** *Not in Classic*  
+* **Spec Icon** *Retail Only*  
    Disabled by default. When enabled, the class icon in the voting frame is replaced with an icon of the candidates' current specialization.
 
 * **Chat**  
@@ -232,10 +232,10 @@ Most of these settings only applies when RCLootCouncil handles loot, as per the 
 * **Autoloot All BoE**  
    Disabled by default. When enabled, any BoE (Bind on Equip) item received by anyone in the group is added to the session frame. If this happens while you're in combat, the session frame is delayed until you leave combat. If disabled, BoE items are not added.
 
-* **Trade Messages**  
+* **Trade Messages** *Retail Only*  
    Enabled by default. When enabled, RCLootCouncil will print a confirmation to the chat window whenever a candidate succesfully trades an item to the winner.
 
-* **Allow Keeping**  
+* **Allow Keeping** *Retail Only*  
    Disabled by default. When enabled, RCLootCouncil will ask a candidate if they want to keep any tradeable item they receive via a popup. If they click yes, the item is not added to the session, otherwise the item is added as normal.
 
 * **Award Later**  
