@@ -95,6 +95,9 @@ Most of these settings are personal options with no importance for the rest of t
 * **Spec Icon** *Not in Classic*  
    Disabled by default. When enabled, the class icon in the voting frame is replaced with an icon of the candidates' current specialization.
 
+* **Chat**  
+   Select which chat frame you want RCLootCouncil to output to. The default is your main chatframe.
+
 #### Loot History
 Unlike most settings here, which are bound to a specific [Ace3 profile](#profile), the loot history stores its data on a faction-realm profile. This means every character on the same realm and faction shares the same [loot history](Loot-History), and it cannot be changed through the [profile](#profile) section.
 
@@ -104,6 +107,9 @@ Unlike most settings here, which are bound to a specific [Ace3 profile](#profile
 
 * **Send History**  
    Enabled by default. When enabled, sends out [loot history](Loot-History) data when ever you award an item as the master looter. Requires "Enable Loot History" to be enabled to function. This does nothing for non master looters. As master looter, you can disable this to only track loot history locally.
+
+* **Send to Guild**  
+   Disabled by default. When enabled, this will send all history entries (created when awarding) to your guild members instead of the group members. This allows you to have a combined guild loot history (e.g. if your guild runs two raid groups). The downside is any non-guildmember won't receive the history.
 
 * **Open the Loot History**  
    A shortcut for ["/rc history"](Loot-History) - opens the loot history.
@@ -231,6 +237,9 @@ Most of these settings only applies when RCLootCouncil handles loot, as per the 
 
 * **Allow Keeping**  
    Disabled by default. When enabled, RCLootCouncil will ask a candidate if they want to keep any tradeable item they receive via a popup. If they click yes, the item is not added to the session, otherwise the item is added as normal.
+
+* **Award Later**  
+   Disabled by default. When enabled, "Award Later" in the session frame is automatically checked.
 
 
 #### Voting Options

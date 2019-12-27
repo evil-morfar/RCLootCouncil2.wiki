@@ -15,6 +15,13 @@ The main module in which the council handles their business.
 
 Not everything can be seen by everyone, and nothing at all unless you're a member of the council or [Observe](Options#voting-options) has been enabled.
 
+### Awarding Items
+As the Master Looter, you're in charge of awarding items. There's two ways you can do that:
+1. Use the [Right click Menu](#right-click-menu).
+2. Alt-click on a row.
+
+Note: Only items awarded this way are tracked in RCLootCouncil. Any other means of awards (particularly using the Master Looter menu) is not tracked!
+
 ### Session info and options
 These are all the info shown outside of the table of candidates. Some of these are the same for all the items in the loot session, while others are depending on the currently selected session.
 
@@ -54,7 +61,8 @@ These are all the info shown outside of the table of candidates. Some of these a
 ### Candidate Table
 The list of candidates, their response and gear related to the currently selected session. Everything in this list is always tied to the selected session.
 
-All columns are sortable by clicking on their header, with a few even sorting by secondary columns when logically applicable.
+All columns are sortable by clicking on their header, with a few even sorting by secondary columns when logically applicable.  
+All rows are selectable (indicated by a yellow background) as well as hover able - mainly used for the "More Info" tooltip. If you're the Master Looter, all rows can also be right-clicked, opening the [Right click Menu](#right-click-menu).
 
 [[https://github.com/evil-morfar/RCLootCouncil2/wiki/img/Voting_frame2.png|alt=voting-frame2]]
 

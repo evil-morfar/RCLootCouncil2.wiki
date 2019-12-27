@@ -35,6 +35,7 @@ For your convenience I made an extra effort to make importing from Google Sheets
 1. Select (`Ctrl-A`) and copy (`Ctrl-C`) everything in the sheet.
 2. Paste (`Ctrl-V`) the data into Import Frame and click **Accept**.
 
+Note: This assumes there's only the required amount of columns present (i.e. no blank columns gets selected). You'd need to only select the columns with content otherwise.
 
 ### CSV file
 All CSV files can be imported by copying the content and pasting it to the import frame in the addon. Do note spreadsheets programs usually have the option to export to CSV.
@@ -44,7 +45,7 @@ All CSV files can be imported by copying the content and pasting it to the impor
 ### Custom Data
 Whether you want to add a couple of missing awards to your history, or import a whole lot of data from a different addon, here's a how-to.  
 
-To simplify the process I've made a [Google Sheet Template](https://docs.google.com/spreadsheets/d/1knOfffkQYbgpg4qHvDfhLL_B8sqiyn3Yw0rSPQ5ShRQ/copy) you can use. This also includes a full fletched example (row A) and a minimum required example (row B). Refer to the [Field description](#field-description) below for information on each individual field.
+To simplify the process I've made a [Google Sheet Template](https://docs.google.com/spreadsheets/d/1knOfffkQYbgpg4qHvDfhLL_B8sqiyn3Yw0rSPQ5ShRQ/copy) you can use. This also includes a full fletched example (row 1) and a minimum required example (row 2). Refer to the [Field description](#field-description) below for information on each individual field.
 
 Once you've filled out the fields, the import process is the same as described [above](#importing-data).
 

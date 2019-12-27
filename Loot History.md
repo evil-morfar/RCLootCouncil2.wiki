@@ -34,7 +34,7 @@ Closes the Loot History.
 The table showing all available, non-filtered entries in the Loot History - 1 award per row.
 
 #### Entries
-Each entry represent one winner of an item awarded with RCLootCouncil. Most of the columns can be sorted by clicking the header - click again to reverse the sort.
+Each entry represent one winner of an item awarded with RCLootCouncil. All columns can be sorted by clicking the header - click again to reverse the sort.
 
 ---
 
@@ -42,7 +42,7 @@ Each entry represent one winner of an item awarded with RCLootCouncil. Most of t
 
 ---
 1. **Class and Name**  
-Shows the class icon and the name of the recipient.
+Shows the class icon and the name of the recipient. Note the class icon's header is invisible, but is still click-able if you want to sort by class.
 2. **Time**  
 The date and time of the award.
 3. **Item**  
@@ -88,7 +88,7 @@ Note: if you simply seek to share you data with others, do use the `Player Expor
 Type | Description
 ----------|-------------
 TSV      | A tab-delimited export, primarily designed for use with Excel. Might be useable in other spreadsheet programs aswell.
-CSV      | A standard comma separated output. Can be imported. Use this if you want to edit your data.
+CSV      | A standard comma separated output. Can be imported. Use this if you want to edit your data. More information is available in the [CSV import article](CSV-Import).
 BBCode   | A standard BBCode (Bulletin Board Code) output used by a lot of forums.
 BBCode SMF | As BBCode, but modified for SMF.
 EQdkp-Plus XML | EQdkp-Plus XML output for use on Enjin sites.
