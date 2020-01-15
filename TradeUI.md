@@ -7,7 +7,6 @@ A module to make trading way easier after being forced to use Personal Loot all 
 
 ---------
 
-![TradeUI](https://github.com/evil-morfar/RCLootCouncil2/wiki/img/TradeUI.png)
 <p align="center">
 [[https://github.com/evil-morfar/RCLootCouncil2/wiki/img/TradeUI.png|alt=tradeui]]
 </p>
