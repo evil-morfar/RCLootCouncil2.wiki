@@ -65,6 +65,7 @@ Enables you to manipulate the Loot History by right clicking on any entry. Chang
 1. **Name**  
 Contains the same list of names as the [name selector](#overview) above. The list is sorted with current group members and latest recipients towards the button for ease of usage. Clicking a name will change the recorded winner to be the selected candidate, and currently this is the only way to modify the winner after a session has ended.   
 *Note: during a session, reawarding an awarded item will also change the loot history for everyone in the group*.
+
 2. **Response**  
 Contains a list of all available responses (except status texts), some listed by category. Clicking a response will change the entry to be of that response - useful for correcting the occasional "Pass" to "Disenchant" etc. Even though the Master Looter's responses are recorded, only your own [responses](Options#buttons-and-responses) are available here, regardless if you're in a group or not.
 
