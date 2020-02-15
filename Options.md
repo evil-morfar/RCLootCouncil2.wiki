@@ -24,6 +24,7 @@ Contains descriptions of every option in RCLootCouncil. Each option is named aft
    * [Ignore Options](#ignore-options)
 * [Awards](#awards)
    * [Auto Award](#auto-award)
+   * [Auto Award BoE's](#auto-award-boe's)
    * [Award Reasons](#award-reasons)
 * [Announcements](#announcements)
    * [Award Announcement](#award-announcement)
@@ -294,6 +295,20 @@ Most of these settings are hidden if the group is disabled.
 * **Auto Award to**  
    Determines who should receive auto awards. A list of current group members are displayed when in a group, otherwise you must input the recipients name manually.
 
+
+* **Reason**  
+   This is the reason used in the loot history and/or when announcing the award. This is selected among the [Award Reasons](#award-reasons).
+
+#### Auto Award BoE's
+Mostly the same as above, except this will only auto award BoE (Bind on Equip) items that are epic (purple colored), Equippable and not a bag. It's independent of the normal auto award, and will be handled first in case the item fits both categories.
+
+*Retail* - Note this works whether you've enabled [Auto Loot BoE options](#looting-options) or not.
+
+* **Auto Awards BoE's**  
+   Disabled by default. When enabled, the below options become available.
+
+* **Auto Award To**  
+   Determines who should receive BoE auto awards. A list of current group members are displayed when in a group, otherwise you must input the recipients name manually.
 
 * **Reason**  
    This is the reason used in the loot history and/or when announcing the award. This is selected among the [Award Reasons](#award-reasons).
