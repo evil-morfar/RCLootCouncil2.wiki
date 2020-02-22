@@ -23,7 +23,9 @@ A dropdown menu of available exports. Hovering shows a tooltip with more informa
 5. **More Info button**  
 Toggles the more info frame. When enabled, this frame shows more details and statistics of the currently selected entry in the table.
 6. **Filter button**  
-Opens the filtering dropdown. Clicking (unchecking) any response or category here will hide entries with that response.
+Opens the filtering dropdown.
+   * Class: Clicking (checking) any class here will only show awards for that/those class(es).
+   * Responses: Clicking (unchecking) any response or category here will hide entries with that response.
 7. **Import button**  
 Opens a frame used for importing Loot History manually. See the [synchronizer page](Synchronizer) for an in-game way of syncing data.
 8. **Export button**  
@@ -64,7 +66,7 @@ Enables you to manipulate the Loot History by right clicking on any entry. Chang
 ---
 1. **Name**  
 Contains the same list of names as the [name selector](#overview) above. The list is sorted with current group members and latest recipients towards the button for ease of usage. Clicking a name will change the recorded winner to be the selected candidate, and currently this is the only way to modify the winner after a session has ended.   
-*Note: during a session, reawarding an awarded item will also change the loot history for everyone in the group*.
+*Note: during a session, reawarding an awarded item will also change the loot history for everyone in the group, and is the recommended method of changing awards.*.
 
 2. **Response**  
 Contains a list of all available responses (except status texts), some listed by category. Clicking a response will change the entry to be of that response - useful for correcting the occasional "Pass" to "Disenchant" etc. Even though the Master Looter's responses are recorded, only your own [responses](Options#buttons-and-responses) are available here, regardless if you're in a group or not.
@@ -84,7 +86,10 @@ Contains a list of all available responses (except status texts), some listed by
 Note: if you simply seek to share you data with others, do use the `Player Export`. It's a lot simpler and doesn't involve the same amount of checks as the CSV import.
 
 #### Export
-**RCLootCouncil** allows you to export your loot history to various file types and formats. If you think an export type is missing or lacking data, just let me know. Currently, the following exports are available:
+**RCLootCouncil** allows you to export your loot history to various file types and formats.
+Filters are taken into account, so only the items you can see on screen are exported.
+
+If you think an export type is missing or lacking data, just let me know. Currently, the following exports are available:
 
 Type | Description
 ----------|-------------
@@ -94,9 +99,8 @@ BBCode   | A standard BBCode (Bulletin Board Code) output used by a lot of forum
 BBCode SMF | As BBCode, but modified for SMF.
 EQdkp-Plus XML | EQdkp-Plus XML output for use on Enjin sites.
 Discord | A simple output for use in Discord messages.
+JSON | All saved fields in a JSON table.
 Player Export | Serialized lua export. Can be imported. Great for sharing you history with others.
-
-*Note: not all exports adheres to the selected data/name, and none of them currently respects filters.*
 
 The following data from a session is stored in the loot history:
 * The awarded item

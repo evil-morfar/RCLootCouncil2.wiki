@@ -31,6 +31,7 @@ If an item has any bonuses those are displayed here. The bonuses tracked are:
    * Leech
    * Speed
    * Indestructible
+   * Corruption
 6. **Buttons**  
 These are the responses available for the given item. These may change depending on how the Master Looter has setup his [buttons options](Options#buttons-and-responses). Upon clicking a response, the item entry is removed, and your response is sent to the council.
 7. **Note button**  

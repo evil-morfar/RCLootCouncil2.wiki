@@ -270,6 +270,9 @@ As a reminder, the Master Looter is always considered part of the council.
 * **Add Rolls**  
    Disabled by default. When enabled, this will automatically add 1-100 random rolls to all items in a session. This is the equivalent of clicking "Add Rolls" in the right click menu on all items. Multiple copies of the same item receive the same roll - otherwise each item gets a different roll, and all rolls are sent to the council. The rolls themselves are the same as each candidate doing a "/roll" except they are guaranteed to be different so ties are impossible.
 
+* **Require Notes**  
+   Disabled by default. When enabled, this will require candidates to put a note on all their responses via the Loot Frame. If they don't, the roll won't be registered; the Loot Frame will stay open, and a message will tell them what went wrong.
+
 #### Ignore Options
 These items will never be handled automatically.
 
