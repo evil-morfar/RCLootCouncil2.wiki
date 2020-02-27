@@ -187,6 +187,9 @@ The majority of these settings determines the layout and permissions for everyon
 
    Note neither of these options directly disables RCLootCouncil at any point, and most features are always useable. It's even possible to render these usage options irrelevant depending on other selected options.
 
+* **Out of Raid Support**  
+   Disabled by default. When enabled, any time you're in group with 8 people or more, anyone outside of an instance will automatically send a "Out of Raid" response, as they would not be eligible for the loot. Enabling this basically prevents you from awarding items outside an instance, including test sessions(!), but is useful if you frequently have players sit outside the raid.
+
 
 
 #### *Classic*
