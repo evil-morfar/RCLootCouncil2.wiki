@@ -12,8 +12,6 @@ Several "Personal Loot" options have been updated to their "Master Loot" equival
 * **Auto Pass**  
 Due to the lack of "active specializations" in Classic, all auto passes are only done on items your class can't equip.
 
-* **Enchanting level**  
-The [voting frame disenchant dropdown](Voting-Frame#Session-info-and-options) will only show "< 300" as I can't find a reliable way to check a player's exact level of Enchanting.
 
 ### Removed
 
