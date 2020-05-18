@@ -202,6 +202,9 @@ The majority of these settings determines the layout and permissions for everyon
 * **Leader Usage**  
    Enabled by default. Selecting this will make the above selection also apply when you're the group leader and enter a raid instance. E.g. "*Ask me every time I become Master Looter*" essentially becomes "*Ask me every time I'm group leader and enter a raid*". This is in addition to the "Usage" setting, not a replacement - i.e. ask me when I'm master looter OR enter a raid as leader.
 
+* **Use with Group Loot**  
+   Disabled by default. Allows you to use RCLootCouncil with the group loot loot method when enabled. The Group Leader acts as the Master Looter for all intents and purposes with this enabled, and will still need to loot all corpses to have loot added, but otherwise the addon works as with Master Loot. The only real difference is that nothing is given out or marked for trading when items are awarded - basically relying on raiders pressing the correct group loot button after an award. Awards are recorded as is, and ensuring that items actually goes to the right candidate is your group's responsibility.
+
 
 #### Looting Options
 Most of these settings only applies when RCLootCouncil handles loot, as per the settings above. As a reminder, a session refers to a set of items being rolled on and voted for. A session is started by the master looter, and only then will people see the loot frame and councilmembers the voting frame. *Note: "Auto Award" is not affeted by these options.*
@@ -274,7 +277,7 @@ As a reminder, the Master Looter is always considered part of the council.
    Disabled by default. When enabled, this will automatically add 1-100 random rolls to all items in a session. This is the equivalent of clicking "Add Rolls" in the right click menu on all items. Multiple copies of the same item receive the same roll - otherwise each item gets a different roll, and all rolls are sent to the council. The rolls themselves are the same as each candidate doing a "/roll" except they are guaranteed to be different so ties are impossible.
 
 * **Require Notes**  
-   Disabled by default. When enabled, this will require candidates to put a note on all their responses via the Loot Frame. If they don't, the roll won't be registered; the Loot Frame will stay open, and a message will tell them what went wrong.
+   Disabled by default. When enabled, this will require candidates to put a note on all their responses via the Loot Frame. If they don't, the roll won't be registered; the Loot Frame will stay open, and a message will tell them what went wrong. The `pass` button is exempt from the rule.
 
 #### Ignore Options
 These items will never be handled automatically.
@@ -305,8 +308,27 @@ Most of these settings are hidden if the group is disabled.
 * **Reason**  
    This is the reason used in the loot history and/or when announcing the award. This is selected among the [Award Reasons](#award-reasons).
 
+#### Auto Award Reputation Items
+__*Classic Only*__  
+Basically the same as [Auto Award](#auto-award) but for reputation items such as Coins and Bijous from Zul'Gurub.
+
+* **Auto Award Reputation Items**  
+   Disabled by default. Enable to automatically award reputation items.
+
+* **Mode**  
+   The method to use when awarding reputation items. There's currently two modes available:
+   1. **Personal**  
+      This is basically a copy of auto awards where you chose a candidate to receive all the items. A seperate `Auto Award To` input box for selecting the candidate appears when this is selected.
+      
+   2. **Round Robin**  
+      Selecting this mode will distribute the items in a round robin fashion, ensuring all candidates receives one item before anyone receives their second. Note that all items are considered to be of equal value, i.e. there's no difference between receiving Zul'Gurub coins or bijous.
+
+* **Reason**  
+   The reason used when auto awarding reputation items. You may want to create a new one [below](#award-reasons) for this.
+
+
 #### Auto Award BoE's
-Mostly the same as above, except this will only auto award BoE (Bind on Equip) items that are epic (purple colored), Equippable and not a bag. It's independent of the normal auto award, and will be handled first in case the item fits both categories.
+Mostly the same as [Auto Award](#auto-award), except this will only auto award BoE (Bind on Equip) items that are epic (purple colored), Equippable and not a bag. It's independent of the normal auto award, and will be handled first in case the item fits both categories.
 
 *Retail* - Note this works whether you've enabled [Auto Loot BoE options](#looting-options) or not.
 
