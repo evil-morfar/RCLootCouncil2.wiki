@@ -45,17 +45,10 @@ Contains descriptions of every option in RCLootCouncil. Each option is named aft
 Most of these settings are personal options with no importance for the rest of the group. These settings are not shared with the group when you're the master looter.
 
 #### General
-* **Activate**  
+* **Active**  
    Enabled by default. Disabling this will turn off RCLootCouncil for all intents and purposes, meaning you won't receive any loot requests or other visual indications of RCLootCouncil being active. Background stuff like version syncing are still active. If used in a raid group, a "Disabled" response is sent to the master looter whenever a loot session is started. This option is reset on every logout/reload. If you're the Master Looter this is the only way of turning off automatic handling of loot.
 
-* **Auto Open**  
-   Enabled by default. When enabled, any time a session starts the voting frame will automatically open, provided the master looter has allowed you it. Otherwise a message is displayed, letting you know a session has begun, and the voting frame can be opened with "/rc open".
-
-* **Auto Close**  
-   Disabled by default. When enabled, the voting frame will close automatically when the master looter ends the session, i.e. when the last item is awarded.
-
-* **Minimize in combat**  
-   Disabled by default. When enabled, all RCLootCouncil frames will automatically be minimized when entering combat. Frames will be maximized again once combat ends.
+* *Classic only: Some options remain here in the Classic version that has been moved to [frame options](#frame-options) in retail.*
 
 * **Append realm names**  
    Disabled by default. When enabled, all player names not from your own realm will be displayed as "player-realm". When disabled, only the player name is shown.
@@ -90,14 +83,23 @@ Most of these settings are personal options with no importance for the rest of t
 
 
 #### Frame options
+* **Auto Open**  
+   Enabled by default. When enabled, any time a session starts the voting frame will automatically open, provided the master looter has allowed you it. Otherwise a message is displayed, letting you know a session has begun, and the voting frame can be opened with "/rc open".
+
+* **Auto Close**  
+   Disabled by default. When enabled, the voting frame will close automatically when the master looter ends the session, i.e. when the last item is awarded.
+
+* **Minimize in combat**  
+   Disabled by default. When enabled, all RCLootCouncil frames will automatically be minimized when entering combat. Frames will be maximized again once combat ends.
+
 * **Auto Trade**  
    Disabled by default. When enabled, items are automatically added to the trade window whenever you trade with a candidate that has won an item currently sitting in your inventory. If disabled, you'll get a popup asking for permission to add the item(s) whenever you open a trade window with the winner.
 
 * **Spec Icon** *Retail Only*  
    Disabled by default. When enabled, the class icon in the voting frame is replaced with an icon of the candidates' current specialization.
 
-* **Chat**  
-   Select which chat frame you want RCLootCouncil to output to. The default is your main chatframe.
+* **Chat Frame**  
+   Select which chat frame you want RCLootCouncil to send messages to. The default is your main chatframe.
 
 #### Loot History
 Unlike most settings here, which are bound to a specific [Ace3 profile](#profile), the loot history stores its data on a faction-realm profile. This means every character on the same realm and faction shares the same [loot history](Loot-History), and it cannot be changed through the [profile](#profile) section.
@@ -209,10 +211,11 @@ The majority of these settings determines the layout and permissions for everyon
 #### Looting Options
 Most of these settings only applies when RCLootCouncil handles loot, as per the settings above. As a reminder, a session refers to a set of items being rolled on and voted for. A session is started by the master looter, and only then will people see the loot frame and councilmembers the voting frame. *Note: "Auto Award" is not affeted by these options.*
 
-* **Auto Start**  
+* **Skip Session Frame**  
+   *Named __Auto Start__ in Classic.*  
    Disabled by default. When enabled, this will essentially skip the session frame step, and start a session with all eligible items. When disabled, you'll see the session frame with an editable list of items before starting the session. See also: [Session Setup](Session-Frame).
 
-* **Alt click Looting**  
+* **Alt click Looting** *Classic only*  
    Enabled by default. When enabled, this allows you to add items from the WoW loot list by holding ALT and clicking on an item. Items are added to the session frame, and it can only be done before a session is started. The session frame doesn't need to be shown for this to work, but it only works on items in the WoW loot list - use "/rc add" for other items.
 
 * **Sort Items**  
@@ -226,18 +229,16 @@ Most of these settings only applies when RCLootCouncil handles loot, as per the 
    7. Item name
 
 
-* **Auto Loot**  
+* **Auto Add Items**  
+   *Named __Auto Loot__ in Classic.*  
    Enabled by default. When enabled, this will automatically gather all eligible items and either add them to the session frame, or start a session, depending on the "Auto Start" setting. If disabled, nothing will happen when you open a loot list - in which case "Alt click Looting" is recommended.
 
-* **Loot Everything**  
+* **Loot Everything** *Classic Only*  
    Enabled by default. "Auto Loot" only handles wearable items, but by enabling this, non-wearables are also handled. These include Tier tokens, relics, mounts, reagents and more.
 
-* **Autoloot BoE**  
+* **Auto Add BoEs**  
+   *Name __Autoloot BoE__ in Classic.*  
    Enabled by default. When enabled, Bind on Equip items are handled like any other item. Disable if you never want them handled automatically.
-
-
-* **Autoloot All BoE**  
-   Disabled by default. When enabled, any BoE (Bind on Equip) item received by anyone in the group is added to the session frame. If this happens while you're in combat, the session frame is delayed until you leave combat. If disabled, BoE items are not added.
 
 * **Trade Messages** *Retail Only*  
    Enabled by default. When enabled, RCLootCouncil will print a confirmation to the chat window whenever a candidate succesfully trades an item to the winner.
@@ -258,7 +259,7 @@ As a reminder, the Master Looter is always considered part of the council.
 * **Multi Vote**  
    Enabled by default. When enabled, council members have an unlimited number of votes. If disabled, every one can only vote once per item.
 
-* **Notes**  
+* **Notes** *Classic Only*  
    Enabled by default. Enables candidates to attach a note to their roll that can be seen in the voting frame.
 
 * **Anonymous Voting**  
@@ -319,7 +320,7 @@ Basically the same as [Auto Award](#auto-award) but for reputation items such as
    The method to use when awarding reputation items. There's currently two modes available:
    1. **Personal**  
       This is basically a copy of auto awards where you chose a candidate to receive all the items. A seperate `Auto Award To` input box for selecting the candidate appears when this is selected.
-      
+
    2. **Round Robin**  
       Selecting this mode will distribute the items in a round robin fashion, ensuring all candidates receives one item before anyone receives their second. Note that all items are considered to be of equal value, i.e. there's no difference between receiving Zul'Gurub coins or bijous.
 

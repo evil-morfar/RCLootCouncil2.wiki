@@ -95,10 +95,6 @@ If `owner` is supplied, the items are added with that player as the owner for al
 Starts a session with looted items tagged for [award later](TODO link).
 
 ---
-#### winners+
-Prints a list of the winners of items currently in your bags.
-
----
 #### list+
 Prints a list of all items in your bags that either are awarded, or should be awarded later.
 
