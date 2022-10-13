@@ -86,8 +86,10 @@ Same as [test](#test), except the items are selected randomly from the latest ra
 
 ---
 #### add+
-**[owner,] item1 [, item2, item3, item4, ...]**  
-Adds an **item** (as produced by shift-clicking an item) to the [session frame](Session-Frame). Several items can be added at once, and doesn't have to have a space between them.
+**[owner,] item1 or "bags" or "all" [, item2, item3, item4, ...]**  
+If the first argument is `bags` or `all`, all items in your bags with a trade timer in their tooltip are added to the session frame. If not, it's assumed you're linking specific items:
+
+Add **item**(s) (as produced by shift-clicking an item) to the [session frame](Session-Frame). Several items can be added at once, and doesn't have to have a space between them.
 If `owner` is supplied, the items are added with that player as the owner for all intents and purposes. `Owner` must be a player in your group.
 
 ---
