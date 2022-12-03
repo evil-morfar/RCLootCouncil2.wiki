@@ -194,8 +194,8 @@ The majority of these settings determines the layout and permissions for everyon
 - **Usage**  
    Choose when you want to use RCLootCouncil. In this section, "use" and "enabled" refers to when to handle dropped loot. 3 options are available:
 
-  - _Ask me every time Personal Loot is enabled_ - default. Will produce a pop-up asking if you want to use RCLootCouncil any time you're in a group and enter an instance.
-  - _Always use RCLootCouncil with Personal Loot_ - automatically enables RCLootCouncil whenever you're the group leader in an instance with Personal Loot enabled, i.e. always. A message is still printed as a reminder when RCLootCouncil is enabled.
+  - _Ask me every time Group Loot is enabled_ - default. Will produce a pop-up asking if you want to use RCLootCouncil any time you're in a group and enter an instance.
+  - _Always use RCLootCouncil with Group Loot_ - automatically enables RCLootCouncil whenever you're the group leader in an instance with Group Loot enabled, i.e. all raids. A message is still printed as a reminder when RCLootCouncil is enabled.
   - _Never use RCLootCouncil_ - selecting this will never prompt you to start using RCLootCouncil. Currently there's no way to use RCLootCouncil with this selected.
 
 - **Only use in raids**  
@@ -262,6 +262,9 @@ Most of these settings only applies when RCLootCouncil handles loot, as per the 
 
 - **Award Later**  
    Disabled by default. When enabled, "Award Later" in the session frame is automatically checked.
+
+- **Auto Group Loot** _Retail Only_  
+   Enabled by default. When enabled, all group members will automatically pass on group loot while you as the Master Looter automatically greeds on all group loot. This causes all loot to almost immediately end up in your bags from where a session can be started. When disabled, RCLootCouncil doesn't do anything and everyone will see the normal group loot interface.
 
 #### Voting Options
 
