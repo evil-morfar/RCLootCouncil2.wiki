@@ -21,10 +21,10 @@ Commands marked with a **+** are only available when being registered as the Mas
 * [fulltest](#fulltest)
 * [add](#add)
 * [award](#award)
-* [winners](#winners)
 * [list](#list)
 * [remove](#remove)
 * [clear](#clear)
+* [start](#start)
 
 
 ## Commands
@@ -111,6 +111,11 @@ Removes all items from the list gathered with [/rc list](#list).
 
 
 
+---
+
+#### start+
+
+Starts the addon with you as the Master Looter - essentially the same as when entering a raid. Depending on your [usage settings](Options#general) you'll either get the usage pop-up or automatically be set as the Master Looter.
 ---
 
 *Installed modules might add more commands not documented here.*
