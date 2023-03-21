@@ -91,6 +91,11 @@ Most of these settings are personal options with no importance for the rest of t
 - **Print Responses**  
    Disabled by default. When enabled, any time you click a response in the loot frame, that response is also printed to the chat.
 
+- **Guild Groups Only** _Retail Only_  
+   Enabled by default. When enabled, RCLootCouncil will only automatically pass group loot items if you're currently in a guild group, i.e more than 80% of the raid members are in your guild, or 60% of party members.  
+
+   If you want to use RCLootCouncil in non guild groups, everyone in your raid will need to disable this option!
+
 #### Frame options
 
 - **Auto Open**  
