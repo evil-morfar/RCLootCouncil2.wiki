@@ -1,1 +1,1 @@
-**RCLootCouncil Wiki** 2022 - *Potdisc*
+**RCLootCouncil Wiki** 2024 - *Potdisc*
